@@ -1,0 +1,28 @@
+# Vendor and rebuilt installers (large, proprietary binaries)
+*.exe
+repack/
+
+# innounp output: keep the recovered script and icon, ignore the payload
+extracted/*
+!extracted/install_script.iss
+!extracted/embedded/
+extracted/embedded/*
+!extracted/embedded/setup.ico
+
+# Inno Setup / install logs
+*.log
+Output/
+
+# Tool and session state
+.remember/
+.serena/
+.claude/settings.local.json
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vs/
+.vscode/
+.idea/
+*.swp
